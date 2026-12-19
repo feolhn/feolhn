@@ -4,7 +4,7 @@
 
 我喜欢做让复杂信息更容易看懂的产品。最近在做记忆宫殿，想让 AI 陪人一起读书、看剧、记笔记。
 
-## [记忆宫殿 · Memory Palace](https://github.com/feolhn/dsh-palace)
+## [记忆宫殿 · Memory Palace](https://dsh-palace.pages.dev)
 
 **一个懂你在想什么的 AI。**
 
@@ -24,13 +24,13 @@
 
 https://github.com/user-attachments/assets/92fff865-fe20-4d07-bc99-9697c6c22c52
 
-[体验模志 ↗](https://moderu.net)
-
 跑分榜单已经够多了。我更想知道，一个模型搭配我每天用的工具，写起代码来到底顺不顺手？
 
 在模志，你可以像在豆瓣标记电影一样，标记自己用过的模型和工具组合，给它们打分、写评价。要是觉得一个模型的脾气很难用文字形容，也可以上传一张它的表情包。
 
 这是我第一次做完整的社区，也是第一次尝试从一个小圈子开始冷启动。
+
+[体验模志 ↗](https://moderu.net) · [GitHub（私有）](https://github.com/feolhn/moderu)
 
 ## [布丁找房 · Pudding](https://apartment.feolhn.cn/)
 
@@ -41,6 +41,8 @@ https://github.com/user-attachments/assets/92fff865-fe20-4d07-bc99-9697c6c22c52
 偏偏越是抢手的公寓，越少需要打广告。有的门店只在微信小程序里留了一点信息，连地址都得翻好几处才能确认。我一家家找，再和 AI 一起整理、核对，把分散的门店、品牌、价格和联系方式放到同一张地图上。
 
 布丁还在打磨中。我希望把它做成一个完全开源的公益项目，让住在附近的人也能顺手补上一家新店，或改正一个过期的电话号码。
+
+[打开地图 ↗](https://apartment.feolhn.cn/) · [GitHub（私有）](https://github.com/feolhn/pudding-home)
 
 ## [瞬见 · Glimpse](https://info-to-image.feolhn.cn/)
 
@@ -58,17 +60,21 @@ https://github.com/user-attachments/assets/92fff865-fe20-4d07-bc99-9697c6c22c52
 
 图中 14.5% 的虚线位置与横轴刻度不符，研究数据请以原文为准。
 
+[体验瞬见 ↗](https://info-to-image.feolhn.cn/) · [GitHub（私有）](https://github.com/feolhn/glimpse)
+
 ## Frontier
 
 我曾参与开发 Frontier，一款面向金融用户和各类前沿科技爱好者的社区产品，目前仍在开发中。
 
-## [PomeFi](https://github.com/feolhn/PomeFiDemo)
+## [PomeFi](https://github.com/feolhn/PomeFiDemo#readme)
 
 **一页能讲清一家上市公司吗？**
 
 这是我做的第一款产品。我把公司资料、财务摘要、关键事件、未来日历和公司关系放进五张卡片，做了一个单页的 A 股个股百科。
 
 PomeFi 来自 Pomelo 和 Finance。做第一个产品的时候，我就想给它起个和自己昵称有关的名字，顺便让金融应用可爱一点。
+
+[项目介绍 ↗](https://github.com/feolhn/PomeFiDemo#readme) · [GitHub](https://github.com/feolhn/PomeFiDemo)
 
 ## 其他
 
