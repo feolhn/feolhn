@@ -2,7 +2,21 @@
 
 嗨，我是柚子（Pomelo）。
 
-我喜欢做让复杂信息更容易看懂的产品。从把一家上市公司装进一页，到把一篇长文画成一张图，最近我又开始好奇，能不能把大家用 AI 的真实感受也放在一起，让人更容易选到适合自己的模型？
+我喜欢做让复杂信息更容易看懂的产品。最近在做记忆宫殿，想让 AI 陪人一起读书、看剧、记笔记。
+
+## [记忆宫殿 · Memory Palace](https://github.com/feolhn/dsh-palace)
+
+**一个懂你在想什么的 AI。**
+
+[![记忆宫殿 · 写下一句话，AI 帮你整理成一格](https://raw.githubusercontent.com/feolhn/dsh-palace/main/assets/readme/remember.zh.jpg)](https://dsh-palace.pages.dev)
+
+读书时碰到一句没看懂的话，我经常要切到另一个应用，告诉 AI 我在读哪本书、刚读到哪里。等聊完回来，还得找刚才读到的那一行。
+
+我想让 AI 陪我一起读。于是我和设计师朋友做了记忆宫殿，一款把个人 AI 和笔记结合起来的 DeepSeek Harness 插件。书、课、剧和随手的念头都能放进一格。你只管记、只管聊，AI 帮你整理，也慢慢记住你。
+
+这是目前我投入最多的个人开源项目。我第一次和设计师一起维护一个仓库，逐个审阅 PR，按里程碑安排迭代，再把新版本发布到 npm。
+
+[在线逛一逛 ↗](https://dsh-palace.pages.dev) · [GitHub](https://github.com/feolhn/dsh-palace) · [npm](https://www.npmjs.com/package/dsh-palace)
 
 ## [模志 · Moderu](https://moderu.net)
 
@@ -41,3 +55,5 @@ https://github.com/user-attachments/assets/92fff865-fe20-4d07-bc99-9697c6c22c52
 这是我做的第一款产品。我把公司资料、财务摘要、关键事件、未来日历和公司关系放进五张卡片，做了一个单页的 A 股个股百科。
 
 PomeFi 来自 Pomelo 和 Finance。做第一个产品的时候，我就想给它起个和自己昵称有关的名字，顺便让金融应用可爱一点。
+
+做完 PomeFi 后，我曾参与金融产品 Frontier 的开发，项目尚未公开发布。
