@@ -86,6 +86,8 @@ https://github.com/user-attachments/assets/92fff865-fe20-4d07-bc99-9697c6c22c52
 
 我全程参与了投研评测集 DeskBench 的出题讨论，学会了设计评测（eval）和评分标准（rubric）。我发现，同一个模型换个运行框架（Harness），表现就可能相差很大。长远来看，我更看好能考察研究判断力的开放题。
 
+在 Frontier，我也研究过如何清洗、筛选和重新组织不同即时通讯（IM）平台的群聊消息，让人不用翻完整段聊天就能找到重要信息。
+
 ## [PomeFi](https://github.com/feolhn/PomeFiDemo#readme)
 
 **一页能讲清一家上市公司吗？**
