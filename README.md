@@ -1,40 +1,53 @@
-# About Me: Pomelo
+<h1 align="center">About Me: Pomelo</h1>
 
-嗨，我是柚子（Pomelo）。
+<p align="center"><b>嗨，我是柚子。</b><br>我喜欢做让复杂信息更容易看懂的产品。<br>最近在做记忆宫殿，想让 AI 陪人一起读书、看剧、记笔记。</p>
 
-我喜欢做让复杂信息更容易看懂的产品。最近在做记忆宫殿，想让 AI 陪人一起读书、看剧、记笔记。
+<p align="center"><a href="https://feolhn.cn/">个人网站 ↗</a> · <a href="#frontier">Frontier</a> · <a href="#其他">其他作品</a></p>
 
-## [记忆宫殿 · Memory Palace](https://dsh-palace.pages.dev)
+<br>
 
-**一个懂你在想什么的 AI。**
+<h2 align="center"><a href="https://dsh-palace.pages.dev">记忆宫殿 · Memory Palace</a></h2>
+<p align="center"><b>一个懂你在想什么的 AI</b></p>
+<p align="center">把书、课、剧和随手的念头放进一座宫殿。<br>你只管记、只管聊，AI 帮你整理，也慢慢记住你。</p>
 
 [![记忆宫殿 · 写下一句话，AI 帮你整理成一格](https://raw.githubusercontent.com/feolhn/dsh-palace/main/assets/readme/remember.zh.jpg)](https://dsh-palace.pages.dev)
 
 读书时碰到一句没看懂的话，我经常要切到另一个应用，告诉 AI 我在读哪本书、刚读到哪里。等聊完回来，还得找刚才读到的那一行。
 
-我想让 AI 陪我一起读。于是我和设计师朋友做了记忆宫殿，一款把个人 AI 和笔记结合起来的 DeepSeek Harness 插件。书、课、剧和随手的念头都能放进一格。你只管记、只管聊，AI 帮你整理，也慢慢记住你。
+我和设计师朋友把这个想法做成了 DeepSeek Harness 的笔记插件。这是我投入最多的个人开源项目，也是我第一次和朋友一起审阅 PR、按里程碑迭代、把新版本发布到 npm。
 
-这是目前我投入最多的个人开源项目。我第一次和设计师一起维护一个仓库，逐个审阅 PR，按里程碑安排迭代，再把新版本发布到 npm。
+<p align="center"><a href="https://dsh-palace.pages.dev"><b>在线逛一逛 ↗</b></a> · <a href="https://github.com/feolhn/dsh-palace">GitHub</a> · <a href="https://www.npmjs.com/package/dsh-palace">npm</a></p>
 
-[在线逛一逛 ↗](https://dsh-palace.pages.dev) · [GitHub](https://github.com/feolhn/dsh-palace) · [npm](https://www.npmjs.com/package/dsh-palace)
+<br>
 
-## [模志 · Moderu](https://moderu.net)
+<h2 align="center"><a href="https://moderu.net">模志 · Moderu</a></h2>
+<p align="center"><b>一个给大模型打分、写短评、发表情包的社区</b></p>
 
-**一个给大模型打分、写短评、发表情包的社区。**
+<table>
+<tr>
+<td width="26%" align="center" valign="middle">
 
 https://github.com/user-attachments/assets/92fff865-fe20-4d07-bc99-9697c6c22c52
 
+</td>
+<td width="74%" valign="middle">
+
 跑分榜单已经够多了。我更想知道，一个模型搭配我每天用的工具，写起代码来到底顺不顺手？
 
-在模志，你可以像在豆瓣标记电影一样，标记自己用过的模型和工具组合，给它们打分、写评价。要是觉得一个模型的脾气很难用文字形容，也可以上传一张它的表情包。
+在模志，你可以像在豆瓣标记电影一样，标记用过的模型和工具组合，打分、写短评。要是觉得一个模型的脾气很难用文字形容，也可以发张表情包。
 
-这是我第一次做完整的社区，也是第一次尝试从一个小圈子开始冷启动。
+这是我第一次做完整的社区，也是第一次从一个小圈子开始尝试冷启动。
 
-[体验模志 ↗](https://moderu.net) · [GitHub（私有）](https://github.com/feolhn/moderu)
+</td>
+</tr>
+</table>
 
-## [布丁找房 · Pudding](https://apartment.feolhn.cn/)
+<p align="center"><a href="https://moderu.net"><b>体验模志 ↗</b></a> · <a href="https://github.com/feolhn/moderu">GitHub（私有）</a></p>
 
-**一张上海品牌长租公寓和服务式公寓的地图。**
+<br>
+
+<h2 align="center"><a href="https://apartment.feolhn.cn/">布丁找房 · Pudding</a></h2>
+<p align="center"><b>一张上海品牌长租公寓和服务式公寓的地图</b></p>
 
 身边不少朋友在上海找房，最想要的是能安稳地住上几年。他们想知道，通勤范围内有哪些长期经营的品牌公寓？谁在运营？大概多少钱？
 
@@ -42,24 +55,36 @@ https://github.com/user-attachments/assets/92fff865-fe20-4d07-bc99-9697c6c22c52
 
 布丁还在打磨中。我希望把它做成一个完全开源的公益项目，让住在附近的人也能顺手补上一家新店，或改正一个过期的电话号码。
 
-[打开地图 ↗](https://apartment.feolhn.cn/) · [GitHub（私有）](https://github.com/feolhn/pudding-home)
+<p align="center"><a href="https://apartment.feolhn.cn/"><b>打开地图 ↗</b></a> · <a href="https://github.com/feolhn/pudding-home">GitHub（私有）</a></p>
 
-## [IPO Daily](https://ipo.feolhn.cn/)
+<br>
 
-北交所打新最火的那阵子，我每次都得翻好几个页面，才能弄清楚哪天申购、要准备多少钱。
+<h2 align="center"><a href="https://ipo.feolhn.cn/">IPO Daily</a></h2>
+<p align="center"><b>给自己做的新股申购日历</b></p>
 
-于是我给自己做了个看板，把分散的新股数据整理到一张日历里，方便一起看申购日程和资金需求，也能查到沪深新股的申购信息。
+北交所打新最火的那阵子，我每次都得翻好几个页面，才能弄清楚哪天申购、要准备多少钱。于是我把分散的新股数据整理到一张日历里，顺手也加上了沪深新股的申购信息。
 
-[打开看板 ↗](https://ipo.feolhn.cn/) · [GitHub（私有）](https://github.com/feolhn/ipo-daily)
+<p align="center"><a href="https://ipo.feolhn.cn/"><b>打开看板 ↗</b></a> · <a href="https://github.com/feolhn/ipo-daily">GitHub（私有）</a></p>
 
-## Frontier
+<br>
 
-我曾在 Frontier 参与产品设计、原型开发和 AI 评测。下面是那段时间做过的一些探索，仓库仅限获授权的成员访问。
+<h2 align="center">Frontier</h2>
+<p align="center">我曾在 Frontier 参与产品设计、原型开发和 AI 评测。<br>以下项目链接指向私有仓库。</p>
+
+<h3 align="center"><a href="https://github.com/feolhn/llm-wiki-site">Atlas Wiki</a></h3>
+<p align="center"><b>一种让大语言模型直接读写和维护的数据库</b></p>
+
+读完今天的消息，和昨天相比，我们多知道了什么？
+
+受 Andrej Karpathy 的 LLM Wiki 启发，我尝试让模型把网上涌来的信息和已有条目逐条对照。同一条消息被转述一百次，知识库也不用多写一百遍。真正值得写回去的，是新事实、新证据，以及能修正原有判断的变化。
+
+<p align="center"><a href="https://github.com/feolhn/llm-wiki-site">站点代码</a> · <a href="https://github.com/feolhn/llm-wiki-content">内容库</a></p>
+
+<h3 align="center">原型与工具</h3>
 
 - [Infinite Canvas](https://github.com/feolhn/frontier-board-lab) · 用无限画板整理早期草图、设计参考和迭代记录。
 - [UI Playground](https://github.com/feolhn/frontier-html-mocks) · 把界面想法做成可交互的网页，方便和团队一起试用、比较。
 - [Tile Library](https://github.com/feolhn/dashboard-tile) · 整理可复用的卡片组件，尝试不同的信息布局。
-- [Atlas Wiki](https://github.com/feolhn/llm-wiki-site) · 受 Andrej Karpathy 的 LLM Wiki 启发，我在个人项目中尝试把零散资料整理成能按主题查阅、持续更新的知识库，也用它辅助团队研究。[内容库](https://github.com/feolhn/llm-wiki-content)
 - [拾流 · Streamlet](https://github.com/feolhn/streamlet) · 探索怎样从持续更新的内容中提炼要点，保留回看原文的线索。
 - [瞬见 · Glimpse](https://github.com/feolhn/glimpse) · 尝试把一篇长文整理成一张信息图，反复打磨信息取舍和阅读顺序。
 
@@ -78,19 +103,21 @@ https://github.com/user-attachments/assets/92fff865-fe20-4d07-bc99-9697c6c22c52
 
 </details>
 
-## [PomeFi](https://github.com/feolhn/PomeFiDemo#readme)
+<br>
 
-**一页能讲清一家上市公司吗？**
+<h2 align="center"><a href="https://github.com/feolhn/PomeFiDemo#readme">PomeFi</a></h2>
+<p align="center"><b>一页能讲清一家上市公司吗？</b></p>
 
 这是我做的第一款产品。我把公司资料、财务摘要、关键事件、未来日历和公司关系放进五张卡片，做了一个单页的 A 股个股百科。
 
 PomeFi 来自 Pomelo 和 Finance。做第一个产品的时候，我就想给它起个和自己昵称有关的名字，顺便让金融应用可爱一点。
 
-[项目介绍 ↗](https://github.com/feolhn/PomeFiDemo#readme) · [GitHub](https://github.com/feolhn/PomeFiDemo)
+<p align="center"><a href="https://github.com/feolhn/PomeFiDemo#readme"><b>项目介绍 ↗</b></a> · <a href="https://github.com/feolhn/PomeFiDemo">GitHub</a></p>
 
-## 其他
+<br>
+
+<h2 align="center">其他</h2>
 
 - [Harvey Eval Study](https://github.com/feolhn/harvey-eval-study)（私有）· 用 13 份模拟并购尽调材料和 50 个评分检查点，拆解一项法律 AI 评测任务。
-
 - [达选 · Dario Daily](https://dario-daily.pages.dev/) · 发现大家都爱转发 Dario 的讲话，索性花了一个小时给他做了个语录网站。可以评论、发表情包，还能一键生成分享卡片。[GitHub ↗](https://github.com/feolhn/dario-daily)
 - [自媒体工作台](https://github.com/feolhn/dsh-media-desk) · 我从「蜗牛的科技笔记」的[原项目](https://github.com/woniuniuniu/dsh-media-desk) fork 了一份，为模志做了几处小调整，支持切换封面配色、逐页调整字号和复用个人提示词。
