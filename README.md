@@ -44,16 +44,6 @@ https://github.com/user-attachments/assets/92fff865-fe20-4d07-bc99-9697c6c22c52
 
 [打开地图 ↗](https://apartment.feolhn.cn/) · [GitHub（私有）](https://github.com/feolhn/pudding-home)
 
-## [拾流 · Streamlet](https://github.com/feolhn/streamlet)
-
-**直播还在继续，已经讲过的重点可以先读起来。**
-
-拾流是我为 Frontier 做的实时内容处理实验。同一场业绩会直播，可以有几种读法。中途加入的人可以先看摘要，关心某个问题的人可以读问答亮点，想核对原话时还能回到转写稿。
-
-我主要在尝试怎样让这些内容跟着直播进度持续更新，以及怎样把文字、图表和演示材料放在一起读。
-
-[工作流与提示词 · GitHub（私有）](https://github.com/feolhn/streamlet)
-
 ## [IPO Daily](https://ipo.feolhn.cn/)
 
 北交所打新最火的那阵子，我每次都得翻好几个页面，才能弄清楚哪天申购、要准备多少钱。
@@ -62,13 +52,21 @@ https://github.com/user-attachments/assets/92fff865-fe20-4d07-bc99-9697c6c22c52
 
 [打开看板 ↗](https://ipo.feolhn.cn/) · [GitHub（私有）](https://github.com/feolhn/ipo-daily)
 
-## [瞬见 · Glimpse](https://info-to-image.feolhn.cn/)
+## Frontier
 
-**万千内容，一图瞬见。**
+我曾在 Frontier 参与产品设计、原型开发和 AI 评测。下面是那段时间做过的一些探索，仓库仅限获授权的成员访问。
 
-把文章、研报或零散的想法发给瞬见，它会把内容整理成一张信息图。
+- [Infinite Canvas](https://github.com/feolhn/frontier-board-lab) · 用无限画板整理早期草图、设计参考和迭代记录。
+- [UI Playground](https://github.com/feolhn/frontier-html-mocks) · 把界面想法做成可交互的网页，方便和团队一起试用、比较。
+- [Tile Library](https://github.com/feolhn/dashboard-tile) · 整理可复用的卡片组件，尝试不同的信息布局。
+- [Atlas Wiki](https://github.com/feolhn/llm-wiki-site) · 受 Andrej Karpathy 的 LLM Wiki 启发，我在个人项目中尝试把零散资料整理成能按主题查阅、持续更新的知识库，也用它辅助团队研究。[内容库](https://github.com/feolhn/llm-wiki-content)
+- [拾流 · Streamlet](https://github.com/feolhn/streamlet) · 探索怎样从持续更新的内容中提炼要点，保留回看原文的线索。
+- [瞬见 · Glimpse](https://github.com/feolhn/glimpse) · 尝试把一篇长文整理成一张信息图，反复打磨信息取舍和阅读顺序。
 
-我花了很多时间调整提示词，试着让模型少放几个装饰性的图标，删掉没人会读的小字，把最重要的内容放在第一眼就能看到的地方。
+我也参与过评测任务和评分标准的设计，研究过运行框架对模型表现的影响，以及怎样从即时通讯消息中提取有用的信息。
+
+<details>
+<summary>看一张瞬见生成的信息图</summary>
 
 <p align="center">
   <a href="https://raw.githubusercontent.com/feolhn/feolhn/main/assets/glimpse/cl-bench-life.png"><img src="assets/glimpse/preview.webp" width="360" alt="瞬见生成的 CL-bench Life 信息图，对比专业场景与真实生活中的上下文学习任务"></a>
@@ -78,15 +76,7 @@ https://github.com/user-attachments/assets/92fff865-fe20-4d07-bc99-9697c6c22c52
 
 图中 14.5% 的虚线位置与横轴刻度不符，研究数据请以原文为准。
 
-[体验瞬见 ↗](https://info-to-image.feolhn.cn/) · [GitHub（私有）](https://github.com/feolhn/glimpse)
-
-## Frontier
-
-我曾参与开发 Frontier，一款面向金融用户和各类前沿科技爱好者的社区产品，目前仍在开发中。
-
-我全程参与了投研评测集 DeskBench 的出题讨论，学会了设计评测（eval）和评分标准（rubric）。我发现，同一个模型换个运行框架（Harness），表现就可能相差很大。长远来看，我更看好能考察研究判断力的开放题。
-
-在 Frontier，我也研究过如何清洗、筛选和重新组织不同即时通讯（IM）平台的群聊消息，让人不用翻完整段聊天就能找到重要信息。
+</details>
 
 ## [PomeFi](https://github.com/feolhn/PomeFiDemo#readme)
 
@@ -99,6 +89,8 @@ PomeFi 来自 Pomelo 和 Finance。做第一个产品的时候，我就想给它
 [项目介绍 ↗](https://github.com/feolhn/PomeFiDemo#readme) · [GitHub](https://github.com/feolhn/PomeFiDemo)
 
 ## 其他
+
+- [Harvey Eval Study](https://github.com/feolhn/harvey-eval-study)（私有）· 用 13 份模拟并购尽调材料和 50 个评分检查点，拆解一项法律 AI 评测任务。
 
 - [达选 · Dario Daily](https://dario-daily.pages.dev/) · 发现大家都爱转发 Dario 的讲话，索性花了一个小时给他做了个语录网站。可以评论、发表情包，还能一键生成分享卡片。[GitHub ↗](https://github.com/feolhn/dario-daily)
 - [自媒体工作台](https://github.com/feolhn/dsh-media-desk) · 我从「蜗牛的科技笔记」的[原项目](https://github.com/woniuniuniu/dsh-media-desk) fork 了一份，为模志做了几处小调整，支持切换封面配色、逐页调整字号和复用个人提示词。
