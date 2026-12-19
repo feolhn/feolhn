@@ -98,4 +98,5 @@ PomeFi 来自 Pomelo 和 Finance。做第一个产品的时候，我就想给它
 
 ## 其他
 
+- [达选 · Dario Daily](https://dario-daily.pages.dev/) · 发现大家都爱转发 Dario 的讲话，索性花了一个小时给他做了个语录网站。可以评论、发表情包，还能一键生成分享卡片。[GitHub ↗](https://github.com/feolhn/dario-daily)
 - [自媒体工作台](https://github.com/feolhn/dsh-media-desk) · 我从「蜗牛的科技笔记」的[原项目](https://github.com/woniuniuniu/dsh-media-desk) fork 了一份，为模志做了几处小调整，支持切换封面配色、逐页调整字号和复用个人提示词。
