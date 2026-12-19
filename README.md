@@ -54,13 +54,13 @@ https://github.com/user-attachments/assets/92fff865-fe20-4d07-bc99-9697c6c22c52
 
 [工作流与提示词 · GitHub（私有）](https://github.com/feolhn/streamlet)
 
-## [IPO 打新看板 · IPO Tracker](https://ipo.feolhn.cn/)
+## [IPO Daily](https://ipo.feolhn.cn/)
 
 北交所打新最火的那阵子，我每次都得翻好几个页面，才能弄清楚哪天申购、要准备多少钱。
 
 于是我给自己做了个看板，把分散的新股数据整理到一张日历里，方便一起看申购日程和资金需求，也能查到沪深新股的申购信息。
 
-[打开看板 ↗](https://ipo.feolhn.cn/) · [GitHub（私有）](https://github.com/feolhn/IPO-Tracker-Website)
+[打开看板 ↗](https://ipo.feolhn.cn/) · [GitHub（私有）](https://github.com/feolhn/ipo-daily)
 
 ## [瞬见 · Glimpse](https://info-to-image.feolhn.cn/)
 
