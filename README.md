@@ -27,7 +27,7 @@
 我花了很多时间调整提示词，试着让模型少放几个装饰性的图标，删掉没人会读的小字，把最重要的内容放在第一眼就能看到的地方。
 
 <p align="center">
-  <a href="https://raw.githubusercontent.com/feolhn/feolhn/main/assets/glimpse/cl-bench-life.png"><img src="assets/glimpse/cl-bench-life.png" width="480" alt="瞬见生成的 CL-bench Life 信息图，对比专业场景与真实生活中的上下文学习任务"></a>
+  <a href="https://raw.githubusercontent.com/feolhn/feolhn/main/assets/glimpse/cl-bench-life.png"><img src="assets/glimpse/preview.webp" width="360" alt="瞬见生成的 CL-bench Life 信息图，对比专业场景与真实生活中的上下文学习任务"></a>
 </p>
 
 *瞬见生成示例 · CL-bench Life · [查看原图](https://raw.githubusercontent.com/feolhn/feolhn/main/assets/glimpse/cl-bench-life.png)*
