@@ -56,4 +56,8 @@ https://github.com/user-attachments/assets/92fff865-fe20-4d07-bc99-9697c6c22c52
 
 PomeFi 来自 Pomelo 和 Finance。做第一个产品的时候，我就想给它起个和自己昵称有关的名字，顺便让金融应用可爱一点。
 
-做完 PomeFi 后，我曾参与金融产品 Frontier 的开发，项目尚未公开发布。
+做完 PomeFi 后，我曾参与开发 Frontier，一款面向金融用户和各类前沿科技爱好者的社区产品，目前仍在开发中。
+
+## 其他
+
+- [自媒体工作台](https://github.com/feolhn/dsh-media-desk) · 我从「蜗牛的科技笔记」的[原项目](https://github.com/woniuniuniu/dsh-media-desk) fork 了一份，为模志做了几处小调整，支持切换封面配色、逐页调整字号和复用个人提示词。
