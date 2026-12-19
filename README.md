@@ -76,6 +76,8 @@ https://github.com/user-attachments/assets/92fff865-fe20-4d07-bc99-9697c6c22c52
 
 我曾参与开发 Frontier，一款面向金融用户和各类前沿科技爱好者的社区产品，目前仍在开发中。
 
+我全程参与了投研评测集 DeskBench 的出题讨论，学着设计评测（eval）和评分标准（rubric），也逐渐觉得，长期来看，能考察研究判断力的开放题比有固定答案的题更有价值。
+
 ## [PomeFi](https://github.com/feolhn/PomeFiDemo#readme)
 
 **一页能讲清一家上市公司吗？**
