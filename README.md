@@ -44,6 +44,16 @@ https://github.com/user-attachments/assets/92fff865-fe20-4d07-bc99-9697c6c22c52
 
 [打开地图 ↗](https://apartment.feolhn.cn/) · [GitHub（私有）](https://github.com/feolhn/pudding-home)
 
+## [业绩会实时听会 · Voice to Text](https://github.com/feolhn/voice-to-text-frontend)
+
+**直播还在继续，已经讲过的重点可以先读起来。**
+
+这是我为 Frontier 做的一个子项目。我们想让一场业绩会直播同时产出几种内容。中途加入的人可以先看摘要，关心某个问题的人可以读问答亮点，想核对原话时还能回到转写稿。
+
+我主要在尝试怎样让这些内容跟着直播进度持续更新，以及怎样把文字、图表和演示材料放在一起读。
+
+[前端展示仓库（GitHub 私有）](https://github.com/feolhn/voice-to-text-frontend)
+
 ## [瞬见 · Glimpse](https://info-to-image.feolhn.cn/)
 
 **万千内容，一图瞬见。**
