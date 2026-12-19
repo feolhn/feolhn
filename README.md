@@ -1,6 +1,6 @@
 <h1 align="center">About Me: Pomelo</h1>
 
-<p align="center"><b>嗨，我是柚子。</b><br>我喜欢做让复杂信息更容易看懂的产品。<br>最近在做记忆宫殿，想让 AI 陪人一起读书、看剧、记笔记。</p>
+<p align="center"><b>嗨，我是柚子。</b><br><em>Not all those who wander are lost.</em> — J.R.R. Tolkien<br>最近在做记忆宫殿，想让 AI 陪人一起读书、看剧、记笔记。</p>
 
 <p align="center"><a href="https://feolhn.cn/">个人网站 ↗</a> · <a href="#frontier">Frontier</a> · <a href="#其他">其他作品</a></p>
 
