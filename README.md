@@ -8,9 +8,9 @@
 
 **一个给大模型打分、写短评、发表情包的社区。**
 
-[![模志宣传片 · 给模型打分、写短评、记录使用历史](assets/moderu/cover.png)](https://raw.githubusercontent.com/feolhn/feolhn/main/assets/moderu/moderu-promo-v2.mp4)
+https://github.com/user-attachments/assets/92fff865-fe20-4d07-bc99-9697c6c22c52
 
-[▶ 观看宣传片 · 33 秒](https://raw.githubusercontent.com/feolhn/feolhn/main/assets/moderu/moderu-promo-v2.mp4) · [体验模志 ↗](https://moderu.net)
+[体验模志 ↗](https://moderu.net)
 
 跑分榜单已经够多了。我更想知道，一个模型搭配我每天用的工具，写起代码来到底顺不顺手？
 
