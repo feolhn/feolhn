@@ -1,6 +1,6 @@
 <h1 align="center">About Me: Pomelo</h1>
 
-<p align="center"><b>嗨，我是柚子。</b><br><em>Not all those who wander are lost.</em> — J.R.R. Tolkien<br>最近在做记忆宫殿，想让 AI 陪人一起读书、看剧、记笔记。</p>
+<p align="center"><b>嗨，我是柚子。</b><br><em>Not all those who wander are lost.</em> — J.R.R. Tolkien</p>
 
 <p align="center"><a href="https://feolhn.cn/">个人网站 ↗</a> · <a href="#frontier">Frontier</a> · <a href="#其他">其他作品</a></p>
 
@@ -59,15 +59,6 @@ https://github.com/user-attachments/assets/92fff865-fe20-4d07-bc99-9697c6c22c52
 
 <br>
 
-<h2 align="center"><a href="https://ipo.feolhn.cn/">IPO Daily</a></h2>
-<p align="center"><b>给自己做的新股申购日历</b></p>
-
-北交所打新最火的那阵子，我每次都得翻好几个页面，才能弄清楚哪天申购、要准备多少钱。于是我把分散的新股数据整理到一张日历里，顺手也加上了沪深新股的申购信息。
-
-<p align="center"><a href="https://ipo.feolhn.cn/"><b>打开看板 ↗</b></a> · <a href="https://github.com/feolhn/ipo-daily">GitHub（私有）</a></p>
-
-<br>
-
 <h2 align="center">Frontier</h2>
 <p align="center">我曾在 Frontier 参与产品设计、原型开发和 AI 评测。<br>以下项目链接指向私有仓库。</p>
 
@@ -118,6 +109,7 @@ PomeFi 来自 Pomelo 和 Finance。做第一个产品的时候，我就想给它
 
 <h2 align="center">其他</h2>
 
+- [IPO Daily](https://ipo.feolhn.cn/) · 给自己做的新股申购日历，方便一起看北交所的申购日程和资金需求，也能查沪深新股。[GitHub（私有）](https://github.com/feolhn/ipo-daily)
 - [Harvey Eval Study](https://github.com/feolhn/harvey-eval-study)（私有）· 用 13 份模拟并购尽调材料和 50 个评分检查点，拆解一项法律 AI 评测任务。
 - [达选 · Dario Daily](https://dario-daily.pages.dev/) · 发现大家都爱转发 Dario 的讲话，索性花了一个小时给他做了个语录网站。可以评论、发表情包，还能一键生成分享卡片。[GitHub ↗](https://github.com/feolhn/dario-daily)
 - [自媒体工作台](https://github.com/feolhn/dsh-media-desk) · 我从「蜗牛的科技笔记」的[原项目](https://github.com/woniuniuniu/dsh-media-desk) fork 了一份，为模志做了几处小调整，支持切换封面配色、逐页调整字号和复用个人提示词。
